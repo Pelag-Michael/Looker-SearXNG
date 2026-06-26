@@ -34,3 +34,11 @@ build/source/searxng
 
 That folder contains upstream SearXNG at the pinned commit with Vincea patches applied.
 
+## Vendored snapshot (AGPL Corresponding Source)
+
+A full in-repo snapshot of the patched source we ship lives in `vendor/searxng/`
+(see `vendor/README.md`). It is the pinned commit above with the patch set
+already applied. This guarantees AGPL-3.0 Corresponding Source remains available
+even if the upstream commit is later removed; it does not depend on upstream
+staying reachable.
+

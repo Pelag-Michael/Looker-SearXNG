@@ -4,6 +4,15 @@ general:
   debug: false
   instance_name: "Looker"
 
+# AGPL-3.0 section 13: the source-code link shown to anyone interacting with
+# this running instance must point to the MODIFIED source we distribute,
+# not to upstream SearXNG.
+brand:
+  git_url: https://github.com/Pelag-Michael/Looker-SearXNG
+  issue_url: https://github.com/Pelag-Michael/Looker-SearXNG/issues
+  docs_url: https://github.com/Pelag-Michael/Looker-SearXNG
+  wiki_url: https://github.com/Pelag-Michael/Looker-SearXNG
+
 search:
   safe_search: 1
   formats:
