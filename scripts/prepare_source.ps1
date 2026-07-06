@@ -26,7 +26,10 @@ function Invoke-Native {
 }
 
 if (Test-Path $SourceRoot) {
-  Remove-Item -LiteralPath $SourceRoot -Recurse -Force
+  # Reset ACLs recursively before deletion — prevents "Permission denied" on .pack files
+  # left by failed git clone/fetch operations (Windows Defender holding temp pack file).
+  try { icacls $SourceRoot /grant "${env:USERNAME}:(OI)(CI)F" /T /Q 2>$null } catch {}
+  cmd /c "rmdir /s /q `"$SourceRoot`""
 }
 
 New-Item -ItemType Directory -Force -Path $SourceRoot | Out-Null
