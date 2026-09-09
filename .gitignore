@@ -5,3 +5,32 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 
+# Sensitive local configuration / credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials*.json
+client_secret*.json
+service-account*.json
+service_account*.json
+google-token*.json
+auth-token*.json
+tokens*.json
+
+# Local/runtime data
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.log
